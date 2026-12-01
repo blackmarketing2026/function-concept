@@ -31,9 +31,45 @@
 .pflege-contact .terminal-body{padding:22px}
 .pflege-cta{margin-top:26px}
 @media(max-width:720px){.pflege-hero{padding:12px 0 40px}.pflege-demo{padding:18px}.pflege-flow{grid-template-columns:1fr}.pflege-flow div{text-align:left}.pflege-contact .terminal-body{padding:16px}}
+
+/* Lazarus-inspired palette, isolated to this landing page. */
+body.pflege-brand{
+  --bg:#fff;--ink:#243323;--dim:#64705f;--border:#e1e7db;
+  --pflege-gruen:#79b82b;--pflege-orange:#f47b00;
+  --blue:#4d821b;--green:#4d821b;--amber:#c45c00;
+  background:#fff;
+}
+.pflege-brand.campaign-page .page-header{background:rgba(255,255,255,.97);border-bottom-color:#e1e7db}
+.pflege-brand .campaign-hero h1{color:#355b21}
+.pflege-brand .campaign-hero h1 span{color:#609c21}
+.pflege-brand .campaign-eyebrow,.pflege-brand .comment{color:#a64e00}
+.pflege-brand .campaign-section-head h2,.pflege-brand .campaign-about h2,.pflege-brand .campaign-checkout h2{color:#53851e}
+.pflege-brand .campaign-grid h3,.pflege-brand .campaign-steps h3,.pflege-brand .pflege-faq summary{color:#355b21}
+.pflege-brand .campaign-strip{border-color:#dbe8cc;background:#dbe8cc}
+.pflege-brand .campaign-strip div,.pflege-brand .campaign-metrics div,.pflege-brand .pflege-flow div{background:#f5faee}
+.pflege-brand .campaign-strip strong,.pflege-brand .campaign-trust-row b,.pflege-brand .campaign-metrics strong,.pflege-brand .pflege-flow b{color:#4d821b}
+.pflege-brand .campaign-icon{background:#edf6df;color:#4d821b}
+.pflege-brand .pflege-demo{box-shadow:0 24px 70px #79b82b24;border-top:4px solid var(--pflege-gruen)}
+.pflege-brand .pflege-search{color:#355b21}
+.pflege-brand .pflege-ad{background:#f5faee;border-left-color:var(--pflege-orange)}
+.pflege-brand .pflege-ad strong{color:#4d821b}
+.pflege-brand .campaign-secondary{color:#a64e00}
+.pflege-brand .tag{background:#edf6df;color:#4d821b;border-color:#d6e8be}
+.pflege-brand .cta-btn,.pflege-brand .btn-solid{background:#4d821b;color:#fff;border-color:#4d821b;box-shadow:none}
+.pflege-brand .cta-btn:hover,.pflege-brand .btn-solid:hover,.pflege-brand .btn-nav:hover{background:#3b6614;color:#fff}
+.pflege-brand .cta-btn:focus-visible,.pflege-brand .btn-solid:focus-visible,.pflege-brand a:focus-visible{outline:3px solid var(--pflege-orange);outline-offset:3px}
+.pflege-brand .campaign-trust-row span,.pflege-brand .campaign-grid article,.pflege-brand .campaign-steps div,.pflege-brand .pflege-faq details{border-color:#dce7d3}
+.pflege-brand .campaign-feature-list span{color:#4d821b}
+.pflege-brand .price-card.highlight{box-shadow:inset 0 0 0 1px var(--pflege-orange)}
+.pflege-brand .campaign-price-card .price .blue{color:#a64e00}
+.pflege-brand .terminal-head{background:#f5faee}
+.pflege-brand .form-field input:focus,.pflege-brand .form-field textarea:focus{border-color:#609c21;box-shadow:0 0 0 3px #79b82b26}
+.pflege-brand .site-footer{background:#263b21}
+.pflege-brand .footer-logo .logo-mark{color:#a8d968}
+.pflege-brand .footer-brand p{color:#d6e3cc}
 </style>
 </head>
-<body class="page-body campaign-page">
+<body class="page-body campaign-page pflege-brand">
 <header class="page-header campaign-header"><div class="page-header-inner">
 <a href="/index" class="page-logo" aria-label="Function Concept Startseite"><img src="/medien/logo.png" alt="Function Concept" class="page-logo-img"></a>
 <nav class="page-nav"><a href="#strategie">Strategie</a><a href="#paket">Paket</a><a href="#kontakt" class="btn-solid btn-nav">Beratung</a></nav>
