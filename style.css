@@ -402,7 +402,7 @@ main{
   font-size:11px;
   margin-bottom:6px;
 }
-.pipe-step h4{
+.pipe-step h3{
   font-family:var(--head);
   font-weight:700;
   font-size:16px;
@@ -1453,3 +1453,11 @@ main{
 /* Artikelbilder und gut lesbare Aktionsbuttons */
 .maler-artikelbild{display:block;width:100%;height:auto;border-radius:12px;margin:0 0 36px;}
 .page-content a.btn-solid,.page-content a.btn-solid:visited{color:#fff;text-decoration:none;}
+
+/* Sichtbare Paket- und Anfragewege im vorhandenen Design */
+.price-note{font-size:14px;line-height:1.55;color:var(--ink);margin:0 0 16px;}
+.package-link{display:inline-block;margin-top:18px;text-decoration:none;max-width:100%;overflow-wrap:anywhere;}
+.campaign-price-summary{font-size:18px;line-height:1.55;margin-bottom:16px;color:#243449;}
+.campaign-price-summary strong{display:block;color:var(--blue);}
+.inquiry-direct h1{font-family:var(--head);font-size:clamp(32px,4vw,48px);line-height:1.12;overflow-wrap:anywhere;margin-bottom:18px;}
+.inquiry-direct #kontaktForm{scroll-margin-top:100px;}

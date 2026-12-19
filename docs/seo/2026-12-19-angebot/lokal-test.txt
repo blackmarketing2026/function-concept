@@ -1,0 +1,6 @@
+119 local sitemap addresses HTTP 200 without redirect; self-canonical exactly once, no noindex
+All formerly noindex HTML files byte-for-byte unchanged
+3 Stripe URLs, exact form markup, API/JS/consent markup and START CTAs unchanged; five core pages each have exactly 1 H1
+No forms submitted; no payment links opened
+desktop UA: all 5 link destinations and anchor resolve, no redirect
+mobile UA: all 5 link destinations and anchor resolve, no redirect
