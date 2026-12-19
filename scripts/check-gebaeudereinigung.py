@@ -38,7 +38,7 @@ for f in files:
 urls=[x.text for x in ET.parse(r/'sitemap.xml').iter('{http://www.sitemaps.org/schemas/sitemap/0.9}loc')]
 assert len(urls)==len(set(urls))
 for f in files:
- assert 'https://function-concept.com/'+str(f.relative_to(r))[:-5] in urls
+ assert 'https://www.function-concept.com/'+str(f.relative_to(r))[:-5] in urls
 for f in r.glob('medien/blog/kundengewinnung/gebaeudereinigung*.svg'):ET.parse(f)
 assert 600/4==150 and 150*.1==15 and 15*.4==6 and 900/2==450 and 1200*.4==480
 result={'checked_internal_references':count,'new_pages':len(files),'errors':errors,'sitemap':'valid XML, unique URLs, all new pages present','svg':'3 valid XML','budget_arithmetic':'passed'}

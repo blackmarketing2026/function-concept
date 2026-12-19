@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://function-concept.com/sitemap.xml
+Sitemap: https://www.function-concept.com/sitemap.xml

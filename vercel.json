@@ -3,7 +3,8 @@
   "trailingSlash": false,
   "git": {
     "deploymentEnabled": {
-      "seo/gebaeudereinigung-2026-11-13": false
+      "seo/gebaeudereinigung-2026-11-13": false,
+      "seo/function-concept-angebot": false
     }
   }
 }
